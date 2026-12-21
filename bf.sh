@@ -17,6 +17,8 @@ Pointer=0
 ProgrammPointer=0
 Programm=()
 
+# TODO: make a map for loops
+
 op_right() {
     ((Pointer += 1))
     if ((Pointer >= ${#Memory[@]})); then
